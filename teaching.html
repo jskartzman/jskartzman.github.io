@@ -17,14 +17,21 @@
     <link rel="stylesheet" href="styles.css">
 
     <style>
-        main {
+        body > main {
+            box-sizing: border-box;
+            width: 100%;
             max-width: 1000px;
             margin: 0 auto;
-            padding: 2rem 1.5rem;
+            padding: 0.5rem 1.5rem 2rem;
         }
 
         main section {
             margin-bottom: 3rem;
+        }
+
+        main > #teaching {
+            margin-top: 0;
+            padding-top: 0;
         }
 
         main h2 {
@@ -33,16 +40,17 @@
             border-bottom: 1px solid #ddd;
         }
 
-        main h3 {
-            margin: 2rem 0 1.25rem;
-        }
-
         main p {
             line-height: 1.8;
             margin: 0 0 1.25rem;
         }
 
+        #teaching > p:first-child {
+            margin-top: 0;
+        }
+
         .teaching-positions {
+            margin: 0;
             padding-left: 1.25rem;
             line-height: 1.6;
         }
@@ -84,8 +92,8 @@
         }
 
         @media (max-width: 600px) {
-            main {
-                padding: 1.5rem 1rem;
+            body > main {
+                padding: 0.5rem 1rem 1.5rem;
             }
 
             #student-evaluations .student-review {
@@ -138,9 +146,9 @@
                 of Applied Mathematics and Statistics as both an
                 undergraduate and a graduate student.
             </p>
-    
+
             <h2>Teaching Experience</h2>
-    
+
             <ul class="teaching-positions">
                 <li><strong>Spring 2026:</strong> AMS 523 — Mathematics of High Frequency Finance — Graduate Teaching Assistant</li>
                 <li><strong>Fall 2020:</strong> AMS 310 — Survey of Probability and Statistics — Undergraduate Teaching Assistant</li>
