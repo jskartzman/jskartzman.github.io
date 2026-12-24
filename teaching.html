@@ -17,19 +17,80 @@
     <link rel="stylesheet" href="styles.css">
 
     <style>
-        #teaching .course {
-            margin-bottom: 1.5rem;
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        main section {
+            margin-bottom: 3rem;
+        }
+
+        main h2 {
+            margin: 0 0 1.25rem;
+            padding-bottom: 0.6rem;
+            border-bottom: 1px solid #ddd;
+        }
+
+        main h3 {
+            margin: 2rem 0 1.25rem;
+        }
+
+        main p {
+            line-height: 1.8;
+            margin: 0 0 1.25rem;
+        }
+
+        .teaching-positions {
+            padding-left: 1.25rem;
+            line-height: 1.6;
+        }
+
+        .teaching-positions li {
+            margin-bottom: 0.75rem;
         }
 
         #student-evaluations .student-review {
             margin: 1.5rem 0;
-            padding: 0.25rem 0 0.25rem 1.25rem;
-            border-left: 3px solid #aaa;
+            padding: 1.25rem 1.5rem;
+            border-left: 3px solid #888;
+            border-radius: 0 6px 6px 0;
+            background: #f7f7f7;
+            color: #333;
+        }
+
+        #student-evaluations .student-review p {
+            margin: 0;
+            line-height: 1.8;
+            font-style: italic;
         }
 
         #student-evaluations .review-source {
             margin-top: 0.75rem;
-            font-size: 0.9em;
+            font-size: 0.85rem;
+            font-style: normal;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            line-height: 1.6;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                padding: 1.5rem 1rem;
+            }
+
+            #student-evaluations .student-review {
+                padding: 1rem;
+            }
         }
     </style>
 </head>
@@ -81,19 +142,10 @@
 
             <h3>Teaching Experience</h3>
 
-            <div class="course">
-                <h4>AMS 523 — Mathematics of High Frequency Finance</h4>
-                <p class="semester">
-                    Teaching Assistant — Spring 2026
-                </p>
-            </div>
-
-            <div class="course">
-                <h4>AMS 310 — Survey of Probability and Statistics</h4>
-                <p class="semester">
-                    Teaching Assistant — Fall 2020
-                </p>
-            </div>
+            <ul class="teaching-positions">
+                <li><strong>Spring 2026:</strong> AMS 523 — Mathematics of High Frequency Finance — Graduate Teaching Assistant</li>
+                <li><strong>Fall 2020:</strong> AMS 310 — Survey of Probability and Statistics — Undergraduate Teaching Assistant</li>
+            </ul>
         </section>
 
         <section id="student-evaluations">
@@ -147,4 +199,3 @@
     </footer>
 </body>
 </html>
-```
