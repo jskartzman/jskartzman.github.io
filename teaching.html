@@ -17,12 +17,17 @@
     <link rel="stylesheet" href="styles.css">
 
     <style>
+        /* Remove the extra gap below the header divider. */
+        body > header {
+            margin-bottom: 0;
+        }
+
         body > main {
             box-sizing: border-box;
             width: 100%;
             max-width: 1000px;
             margin: 0 auto;
-            padding: 0.5rem 1.5rem 2rem;
+            padding: 1rem 1.5rem 2rem;
         }
 
         main section {
@@ -93,7 +98,7 @@
 
         @media (max-width: 600px) {
             body > main {
-                padding: 0.5rem 1rem 1.5rem;
+                padding: 1rem 1rem 1.5rem;
             }
 
             #student-evaluations .student-review {
