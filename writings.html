@@ -9,47 +9,115 @@
     <meta property="og:title" content="Writings | Joshua Kartzman">
     <meta property="og:description" content="Notes and essays by Joshua Kartzman.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="#">
+    <meta property="og:url" content="https://jskartzman.github.io/writings.html">
+
     <title>Writings | Joshua Kartzman</title>
+
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;500;600&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
+
+    <style>
+        body > header {
+            margin-bottom: 0;
+        }
+
+        body > main {
+            box-sizing: border-box;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 1rem 1.5rem 2rem;
+        }
+
+        main > #writings {
+            margin-top: 0;
+            padding-top: 0;
+        }
+
+        #writings > p {
+            margin: 0 0 1.25rem;
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            line-height: 1.6;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        @media (max-width: 600px) {
+            body > main {
+                padding: 1rem 1rem 1.5rem;
+            }
+        }
+    </style>
 </head>
+
 <body id="top">
     <header>
         <div class="header-content">
             <h1>Joshua Kartzman</h1>
-            <p>Writings</p>
-            <nav class="social-links-header" aria-label="Main navigation">
-                <a href="index.html"><i class="fas fa-home" aria-hidden="true"></i> Home</a>
-                <a href="teaching.html"><i class="fas fa-chalkboard-teacher" aria-hidden="true"></i> Teaching</a>
-                <a href="writings.html" aria-current="page"><i class="fas fa-pen" aria-hidden="true"></i> Writings</a>
-            </nav>
+            <p>Applied Mathematics and Statistics PhD Candidate (Mathematician in Training, Connoisseur of Frozen Blueberries and Instant Coffee) • Stony&nbsp;Brook&nbsp;University</p>
+
+            <div class="social-links-header">
+                <a href="index.html">
+                    <i class="fas fa-home" aria-hidden="true"></i> Home
+                </a>
+                <a href="mailto:joshua.kartzman@stonybrook.edu">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    joshua.kartzman@stonybrook.edu
+                </a>
+                <a href="https://scholar.google.com/citations?user=hmwAumEAAAAJ"
+                   target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                    Google Scholar
+                </a>
+                <a href="teaching.html">
+                    <i class="fas fa-chalkboard-teacher" aria-hidden="true"></i>
+                    Teaching
+                </a>
+                <a href="writings.html" aria-current="page">
+                    <i class="fas fa-pen" aria-hidden="true"></i>
+                    Writings
+                </a>
+            </div>
         </div>
+
         <div class="header-image">
             <img src="images/profile.jpg" alt="Profile Photo">
         </div>
     </header>
 
     <main>
-        <section id="writings">
-            <h2>Writings</h2>
-            <p>I had a friend during my junior year of undergrad who I met online and knew for only a few months in 2021 during the COVID-19 pandemic. 
-                We never met in person, but we had a great deal in common and had very similar thought patterns. 
-                I really enjoyed talking to her, and she sometimes seemed like an older, wiser version of myself when we spoke. 
+        <section id="writings" aria-label="Writings">
+            <p>
+                I had a friend during my junior year of undergrad who I met online and knew for only a few months in 2021 during the COVID-19 pandemic.
+                We never met in person, but we had a great deal in common and had very similar thought patterns.
+                I really enjoyed talking to her, and she sometimes seemed like an older, wiser version of myself when we spoke.
                 It was an interesting friendship that unfortunately ran its course.
                 Nevertheless, she was the right person at the right time to guide me through a difficult period of my early adulthood.
-                Speaking with her those months taught me lessons and skills I was not able to grasp at the time, but have come to appreciate years later and use now in my life. For that, I remain grateful. 
-                She was EXTREMELY intelligent and an EXCELLENT writer, and she always encouraged me to pursue writing and journaling. 
-                That encouragement has stayed with me. 
+                Speaking with her those months taught me lessons and skills I was not able to grasp at the time, but have come to appreciate years later and use now in my life. For that, I remain grateful.
+                She was EXTREMELY intelligent and an EXCELLENT writer, and she always encouraged me to pursue writing and journaling.
+                That encouragement has stayed with me.
             </p>
-            <p>I plan mostly on writing about mathematics, but I plan to also write about other things that are of interest to me, including chess, planes, music, comics, video games, movies, books, philosophy, etc.
+
+            <p>
+                I plan mostly on writing about mathematics, but I plan to also write about other things that are of interest to me, including chess, planes, music, comics, video games, movies, books, philosophy, etc.
             </p>
         </section>
     </main>
 
     <footer>
-        <p>Last updated: December 2026. Design and source code from <a href="https://cs.stanford.edu/~yuhuiz/">Yuhui Zhang's website</a>.</p>
+        <p><a href="index.html">Return to Homepage</a></p>
+        <p>
+            Last updated: December 2026. Design and source code from
+            <a href="https://cs.stanford.edu/~yuhuiz/">Yuhui Zhang's website</a>.
+        </p>
     </footer>
 </body>
 </html>
