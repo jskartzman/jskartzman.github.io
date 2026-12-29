@@ -1,1 +1,231 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Cooking, favorite recipes, and cookware recommendations by Joshua Kartzman.">
+    <meta name="author" content="Joshua Kartzman">
+
+    <meta property="og:title" content="Cooking | Joshua Kartzman">
+    <meta property="og:description" content="A collection of my favorite recipes and thoughts on cooking.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jskartzman.github.io/recipes/">
+
+    <title>Cooking | Joshua Kartzman</title>
+
+    <link rel="canonical" href="https://jskartzman.github.io/recipes/">
+
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;500;600&display=swap">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <link rel="stylesheet" href="../styles.css">
+
+    <style>
+        body > header {
+            margin-bottom: 0;
+        }
+
+        body > main {
+            box-sizing: border-box;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 1rem 1.5rem 2rem;
+        }
+
+        #recipes {
+            margin-top: 0;
+            padding-top: 0;
+        }
+
+        #recipes p {
+            line-height: 1.8;
+        }
+
+        .cooking-image {
+            display: block;
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            margin: 20px auto;
+            border-radius: 5px;
+        }
+
+        .recipe-list {
+            padding-left: 1.5rem;
+            line-height: 2;
+        }
+
+        .recipe-list a {
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .back-link {
+            margin-top: 2rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            line-height: 1.6;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        @media (max-width: 600px) {
+            body > main {
+                padding: 1rem 1rem 1.5rem;
+            }
+
+            .cooking-image {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body id="top">
+
+    <header>
+        <div class="header-content">
+
+            <h1>Joshua Kartzman</h1>
+
+            <p>
+                Applied Mathematics and Statistics PhD Candidate
+                • Stony&nbsp;Brook&nbsp;University
+            </p>
+
+            <div class="social-links-header">
+
+                <a href="../index.html">
+                    <i class="fas fa-home" aria-hidden="true"></i>
+                    Home
+                </a>
+
+                <a href="mailto:joshua.kartzman@stonybrook.edu">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    joshua.kartzman@stonybrook.edu
+                </a>
+
+                <a href="https://scholar.google.com/citations?user=hmwAumEAAAAJ"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                    Google Scholar
+                </a>
+
+                <a href="../teaching.html">
+                    <i class="fas fa-chalkboard-teacher" aria-hidden="true"></i>
+                    Teaching
+                </a>
+
+                <a href="../writings.html">
+                    <i class="fas fa-pen" aria-hidden="true"></i>
+                    Writings
+                </a>
+
+            </div>
+        </div>
+
+        <div class="header-image">
+            <img src="../images/profile.jpg"
+                 alt="Portrait of Joshua Kartzman">
+        </div>
+    </header>
+
+    <main>
+        <section id="recipes" aria-labelledby="recipes-title">
+
+            <h2 id="recipes-title">Cooking</h2>
+
+            <p>
+                My grandfather always said his favorite subject
+                in school was lunch. Following in his footsteps,
+                I also enjoy eating. Since my wife taught me how
+                to cook, I am obviously very partial to Indian
+                food, and I fully admit that I am biased.
+                I believe Indian food is God's food.
+                Nevertheless, being part Italian, I also enjoy
+                making homemade pasta.
+            </p>
+
+            <img
+                src="../images/pasta.jpeg"
+                alt="Homemade pasta"
+                class="cooking-image"
+                loading="lazy"
+            >
+
+            <h3>Recipe Collection</h3>
+
+            <p>
+                Here are some of my favorite recipes:
+            </p>
+
+            <ul class="recipe-list">
+                <li>
+                    <a href="dal.html">Dal</a>
+                </li>
+            </ul>
+
+            <h3>Cookware</h3>
+
+            <p>
+                I also have very strong opinions on cookware.
+                I'm a big believer in stainless steel, and I
+                STRONGLY recommend checking out
+                <a href="https://www.youtube.com/@steelpanguy"
+                   target="_blank"
+                   rel="noopener noreferrer">Steel Pan Guy</a>.
+                I learned everything I know about stainless steel
+                pans from him; the guy is a wizard.
+            </p>
+
+            <p>
+                This is my favorite pan, which I use to make
+                omelettes:
+            </p>
+
+            <img
+                src="../images/steelpan.jpeg"
+                alt="My favorite stainless steel pan for making omelettes"
+                class="cooking-image"
+                loading="lazy"
+            >
+
+            <p class="back-link">
+                <a href="../writings.html">
+                    ← Back to Writings
+                </a>
+            </p>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            <a href="../index.html">Return to Homepage</a>
+        </p>
+
+        <p>
+            Last updated: December 2026.
+            Design and source code from
+            <a href="https://cs.stanford.edu/~yuhuiz/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Yuhui Zhang's website
+            </a>.
+        </p>
+    </footer>
+
+</body>
+</html>
